@@ -1,0 +1,11 @@
+{
+  "name": "bun-microservices-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["services/*", "libs/*"],
+  "scripts": {
+    "gateway": "bun run services/gateway/src/index.ts",
+    "auth": "bun run services/auth/src/index.ts",
+    "products": "bun run services/products/src/index.ts"
+  }
+}

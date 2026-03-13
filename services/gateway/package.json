@@ -1,0 +1,16 @@
+{
+  "name": "@micro/gateway",
+  "version": "1.0.0",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@micro/config": "workspace:*",
+    "@micro/types": "workspace:*"
+  },
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "typecheck": "tsc --noEmit"
+  }
+}
